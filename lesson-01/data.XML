@@ -1,0 +1,13 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<person>
+	  <name> Nguyen Van A </name>
+	  <age>20</age>
+	  <major>Computer Science</major>
+	  <gpa>3.5</gpa>
+	  <course>Data Structure</course>
+	  <course>Programming Fudamentals</course>
+	  <course>Web development</course>
+</person>
+
+	

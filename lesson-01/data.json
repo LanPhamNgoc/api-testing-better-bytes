@@ -1,0 +1,7 @@
+{
+	  "name": "Nguyen Van A",
+	  "Age": 20,
+	  "Major": "Computer Science",
+	  "GPA": 3.5,
+      "course": ["Data Structure", "Programming Fudamentals","Web development"]
+}
