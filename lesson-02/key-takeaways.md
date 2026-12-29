@@ -54,10 +54,20 @@ Tóm tắt nội dung bài 2
 # Các thành phần trong Response
 ## Status code:
 ### 1XX cho biết request dc server chấp nhận và đang xử lý
+* 101: thông tin đã được xử lý
 ### 2XX: request được xử lý thành công
+* 201: tạo dữ liệu thành công
 ### 3XX: Server đã chuyển sang địa chỉ khác => đổi URL khác
+* 301/302: URL đã được chuyển hướng vĩnh viễn/ chuyển hướng tạm thời
 ### 4XX: lỗi từ request (sai hoặc thieeys thông tin) ở phía client
+* 400: Request không hợp lệ (thiếu thông tin)
+* 401: Unauthorized: tài khoản chưa được xác thực
+* 403: kài khoản không có quyền truy cập
+* 404: không tìm thấy tài nguyên
 ### 5XX: Serve lỗi
+* 502: không kết nối được với database/gateway phía sau
+* 500: server gặp lỗi nội bộ
+* 503: server lỗi tạm thời
 ### 6XX: lỗi cấu hình
 
 ## Header: giống header của request, nhưng lần này là metadata của response
